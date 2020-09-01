@@ -1,5 +1,3 @@
-# Community showcase
-
 ## Games
 
 The following games are all playable in the browser (built through Emscripten).
