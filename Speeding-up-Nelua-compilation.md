@@ -120,8 +120,7 @@ compile      65.0 ms
 total build  124.9 ms
 ```
 
-Here GCC was used, and noticed that it compiled much faster,
-even though we are using GCC.
+Here GCC was used, but notice that it compiled much faster after we compiled the `minilua.h` into the object file `minilua.o`.
 You could use some build system to precompile C files for you like a plain
 Makefile, or even make a minor build system in the Nelua preprocessor.
 
