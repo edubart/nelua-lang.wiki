@@ -33,7 +33,7 @@ and after cloning Nelua you usually compile its Lua interpreter using `make`,
 by default it will compile with a general optimization flags to work on most systems.
 However you can compile it optimized your system using `make optimized-nelua-lua`,
 this should speedup the compiler in general, though this will only optimize Nelua compiler,
-not the C compiler, so lets the time to generate the C file this time (using `-c` instead of `-b`)
+not the C compiler, so lets look at time to generate the C file this time (using `-c` instead of `-b`)
 
 ```bash
 $ nelua -tcC tests/all_test.nelua
