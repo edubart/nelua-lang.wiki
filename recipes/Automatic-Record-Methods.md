@@ -2,16 +2,17 @@
 
 Sometimes it's useful to define methods automatically via meta-programming,
 based on its first usage, this recipe will show how to do this in Nelua.
+
 Note that this recipe requires some familiarity with Nelua meta-programming first.
 
 People familiar with Lua know it's possible to do this via the `__index` metamethod 
 and with Ruby know this is possible with the `method_missing` idiom.
 
 In Nelua this is also possible to do similar at compile-time; that is,
-you can define new methods based on its name on its first usage,
-and there won't be runtime costs because this will be done at compile-time.
+you can define new methods based on its name on its first usage 
+and there won't be runtime costs, because this will be done at compile-time.
 
-This is useful for example to implement auto swizzling methods on math vector types,
+This is useful, for example, to implement auto swizzling methods on math vector types,
 a common idiom used to code GPU shaders (what swizzling methods are will be described shortly),
 but they can make code with lots of math vector algebra more readable and simple.
 
@@ -28,9 +29,8 @@ local v: vec4 = {x=1, y=2, z=3, w=4}
 print(v.x, v.y, v.z, v.w) -- outputs: 1.0 2.0 3.0 4.0
 ```
 
-A swizzling method in this case,
-would be a method to converts a `vec` type into other `vec` type,
-optionally changing the elements order, for example, let's implement one manually:
+A swizzling method in this case would be a method to converts a `vec` type into other `vec` type,
+optionally changing the elements order; for example, let's implement one manually:
 
 ```lua
 -- Swizzling method that returns a vec3 with elements `z`, `y` and `x`.
@@ -43,14 +43,14 @@ local rv3: vec3 = v:zyx() -- a vec3 with the first 3 elements of `v` in reverse 
 print(rv3.x, rv3.y, rv3.z) -- outputs: 3.0 2.0 1.0
 ```
 
-Now suppose you want to implement all swizzling methods combinations for all `vec` types manually,
+Now suppose you want to implement all swizzling methods combinations for all `vec` types manually;
 that would be about `4*4*4*4 + 4*4*4 + 4*4 = 336` different methods for `vec4`,
 `3*3*3*3 + 3*3*3 + 3*3 = 117` different methods for `vec3`,
 and `2*2*2*2 + 2*2*2 + 2*2 = 28` different methods for `vec2`, in total 481 methods!
 
 That is a lot of methods to implement manually, and still a lot of methods to implement 
 even via simple code generation of all combinations, because most of them 
-will probably never be used, and this would put additional needless work in our compiler,
+will probably never be used, and this would put needless work in our compiler additionally,
 thus increasing compile time.
 
 So let's use automatic method generation to the rescue!
@@ -85,7 +85,7 @@ v:xxx()
 v:xxx()
 ```
 
-The above example will give this output:
+The above example will produce the following output:
 
 ```
 defining method 'xxx'
@@ -95,11 +95,11 @@ in method xxx
 
 The `defining method 'xxx'` is a message shown only at compile-time, for debug purposes;
 note that it's only shown once, so we are really defining that method just once.
-
+<!-- @edubart, this needs rephrasing... -->
 While `in method xxx` is shown twice, because we call the method twice at runtime.
 
 Great! With this basic covered,
-we only need now to come up with some macros to implement what we desire,
+we only need now to come up with some macros to implement what we desire;
 here it's the full working example of automatically defining swizzling methods:
 
 ```lua
@@ -137,9 +137,9 @@ local function vec_swizzling_methods(vecT)
 end
 ]]
 
-local vec2 = @record{x: number, y: number}
-local vec3 = @record{x: number, y: number, z: number}
-local vec4 = @record{x: number, y: number, z: number, w: number}
+local vec2: type = @record{x: number, y: number}
+local vec3: type = @record{x: number, y: number, z: number}
+local vec4: type = @record{x: number, y: number, z: number, w: number}
 
 -- Implement swizzling methods for vec types.
 ## vec_swizzling_methods(vec4)
@@ -158,14 +158,14 @@ do -- Test swizzling
 end
 ```
 
-Note that methods `xyx`, `yz`, `xw`, `yyyy` are not manually defined,
+Note that methods `xyx`, `yz`, `xw`, `yyyy` are not manually defined;
 they were defined using meta-programming, compile-time magic!
 
 Swizzling for `vec` types like the above is widely used in shader languages like GLSL and HLSL,
 they are handy to make math intensive algorithms.
 
-That is for this recipe, this can be used for other interesting stuff,
+That is for this recipe, this can be used for other interesting stuff;
 for example it could be used to define methods that do different things based on its name,
-like in Ruby world some libraries automatically implements methods like `find_by_` or
+like in Ruby world some libraries automatically implement methods like `find_by_` or
 `find_all_by_` suffixed with a field name,
 to specialize different find functions based on the field name.
