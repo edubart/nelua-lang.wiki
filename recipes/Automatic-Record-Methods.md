@@ -20,9 +20,9 @@ This recipe will ultimately present an implementation for swizzling with some me
 To begin simple, let's define our math vector types:
 
 ```lua
-local vec2 = @record{x: number, y: number}
-local vec3 = @record{x: number, y: number, z: number}
-local vec4 = @record{x: number, y: number, z: number, w: number}
+local vec2: type = @record{x: number, y: number}
+local vec3: type = @record{x: number, y: number, z: number}
+local vec4: type = @record{x: number, y: number, z: number, w: number}
 
 local v: vec4 = {x=1, y=2, z=3, w=4}
 print(v.x, v.y, v.z, v.w) -- outputs: 1.0 2.0 3.0 4.0
