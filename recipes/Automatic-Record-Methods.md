@@ -29,7 +29,7 @@ local v: vec4 = {x=1, y=2, z=3, w=4}
 print(v.x, v.y, v.z, v.w) -- outputs: 1.0 2.0 3.0 4.0
 ```
 
-A swizzling method in this case would be a method to converts a `vec` type into other `vec` type,
+A swizzling method in this case would be a method that converts a `vec` type into other `vec` type,
 optionally changing the elements order; for example, let's implement one manually:
 
 ```lua
