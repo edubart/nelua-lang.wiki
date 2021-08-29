@@ -166,7 +166,8 @@ they were defined using meta-programming, compile-time magic!
 Swizzling for `vec` types like the above is widely used in shader languages like GLSL and HLSL,
 they are handy to make math intensive algorithms.
 
-That is for this recipe, this can be used for other interesting stuff;
-for example it could be used to define methods that do different things based on their name,
+That is for this recipe; this can be used for other interesting stuff.
+
+For example, it could be used to define methods that do different things based on their name,
 like in Ruby world some libraries automatically implement methods like `find_by_` or
 `find_all_by_` suffixed with a field name, to specialize different find functions based on the field name.
