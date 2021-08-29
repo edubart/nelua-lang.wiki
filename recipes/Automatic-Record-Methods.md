@@ -2,19 +2,23 @@
 
 Sometimes it's useful to define methods automatically via meta-programming,
 based on its first usage, this recipe will show how to do this in Nelua.
-Note that this recipes requires some familiarity with Nelua meta programming first.
+Note that this recipe requires some familiarity with Nelua meta-programming first.
 
-People familiar with Lua know it's possible to do this via the `__index` metamethod,
-people familiar with Ruby know this is possible with the `method_missing` idiom.
-In Nelua this it's also possible to do similar at compile-time, that is,
+People familiar with Lua know it's possible to do this via the `__index` metamethod 
+and with Ruby know this is possible with the `method_missing` idiom.
+
+In Nelua this is also possible to do similar at compile-time; that is,
 you can define new methods based on its name on its first usage,
 and there won't be runtime costs because this will be done at compile-time.
+
 This is useful for example to implement auto swizzling methods on math vector types,
-a common idiom used to code GPU shaders, what swizzling methods are will be described shortly,
+a common idiom used to code GPU shaders (what swizzling methods are will be described shortly),
 but they can make code with lots of math vector algebra more readable and simple.
-This recipe will ultimately present a implementation for swizzling with some meta-programming.
+
+This recipe will ultimately present an implementation for swizzling with some meta-programming.
 
 To begin simple, let's define our math vector types:
+
 ```lua
 local vec2 = @record{x: number, y: number}
 local vec3 = @record{x: number, y: number, z: number}
@@ -42,19 +46,21 @@ print(rv3.x, rv3.y, rv3.z) -- outputs: 3.0 2.0 1.0
 Now suppose you want to implement all swizzling methods combinations for all `vec` types manually,
 that would be about `4*4*4*4 + 4*4*4 + 4*4 = 336` different methods for `vec4`,
 `3*3*3*3 + 3*3*3 + 3*3 = 117` different methods for `vec3`,
-and `2*2*2*2 + 2*2*2 + 2*2 = 28` different methods for `vec2`, totalizing 481 methods!
-That is a lot of methods to implement manually,
-and still a lot of methods to implement even via simple code generation of all combinations,
-because most of them will probably never be used,
-and this would put extra unneeded work in our compiler,
+and `2*2*2*2 + 2*2*2 + 2*2 = 28` different methods for `vec2`, in total 481 methods!
+
+That is a lot of methods to implement manually, and still a lot of methods to implement 
+even via simple code generation of all combinations, because most of them 
+will probably never be used, and this would put additional needless work in our compiler,
 thus increasing compile time.
+
 So let's use automatic method generation to the rescue!
 
-The idea is simple,
-what if we have a way to automatically implement `vec4.zyx` automatically on it's first usage?
-Well this is possible with some meta programming,
-if we hook the first time the compiler tries to index `.zyx` method,
-and we define the method right away before the compiler uses it:
+The idea is simple; what if we have a way to automatically implement 
+`vec4.zyx` automatically on its first usage?
+
+Well this is possible with some meta-programming; if we hook the first time 
+the compiler tries to index `.zyx` method and we define the method right away 
+before the compiler uses it:
 
 ```lua
 ##[[
@@ -87,8 +93,9 @@ in method xxx
 in method xxx
 ```
 
-The `defining method 'xxx'` is a message shown only at compile-time,
-for debug purposes, note that it's only shown once, so we are really defining that method once.
+The `defining method 'xxx'` is a message shown only at compile-time, for debug purposes;
+note that it's only shown once, so we are really defining that method just once.
+
 While `in method xxx` is shown twice, because we call the method twice at runtime.
 
 Great! With this basic covered,
@@ -152,7 +159,7 @@ end
 ```
 
 Note that methods `xyx`, `yz`, `xw`, `yyyy` are not manually defined,
-they were defined using meta programming, compile-time magic!
+they were defined using meta-programming, compile-time magic!
 
 Swizzling for `vec` types like the above is widely used in shader languages like GLSL and HLSL,
 they are handy to make math intensive algorithms.
