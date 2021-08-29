@@ -1,5 +1,3 @@
-# Automatic Record Methods
-
 Sometimes it's useful to define methods automatically via meta-programming,
 based on its first usage, this recipe will show how to do this in Nelua.
 
