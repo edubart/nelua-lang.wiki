@@ -48,15 +48,14 @@ that would be about `4*4*4*4 + 4*4*4 + 4*4 = 336` different methods for `vec4`,
 `3*3*3*3 + 3*3*3 + 3*3 = 117` different methods for `vec3`,
 and `2*2*2*2 + 2*2*2 + 2*2 = 28` different methods for `vec2`, in total 481 methods!
 
-That is a lot of methods to implement manually, and still a lot of methods to implement 
+That is a lot of methods to implement manually and still a lot of methods to implement 
 even via simple code generation of all combinations, because most of them 
-will probably never be used, and this would put needless work in our compiler additionally,
+will probably never be used, and this would put additional needless work in our compiler,
 thus increasing compile time.
 
-So let's use automatic method generation to the rescue!
+Enter automatic method generation!
 
-The idea is simple; what if we have a way to automatically implement 
-`vec4.zyx` automatically on its first usage?
+The idea is simple; what if we have a way to implement `vec4.zyx` automatically on its first usage?
 
 Well this is possible with some meta-programming; if we hook the first time 
 the compiler tries to index `.zyx` method and we define the method right away 
@@ -95,11 +94,12 @@ in method xxx
 
 The `defining method 'xxx'` is a message shown only at compile-time, for debug purposes;
 note that it's only shown once, so we are really defining that method just once.
-<!-- @edubart, this needs rephrasing... -->
+-- @edubart, can you rephrase the sentence below please? I don't understand its actual meaning...
 While `in method xxx` is shown twice, because we call the method twice at runtime.
 
-Great! With this basic covered,
-we only need now to come up with some macros to implement what we desire;
+Great!
+
+With this basic covered, now we only need to come up with some macros to implement what we desire;
 here it's the full working example of automatically defining swizzling methods:
 
 ```lua
@@ -165,7 +165,6 @@ Swizzling for `vec` types like the above is widely used in shader languages like
 they are handy to make math intensive algorithms.
 
 That is for this recipe, this can be used for other interesting stuff;
-for example it could be used to define methods that do different things based on its name,
+for example it could be used to define methods that do different things based on their name,
 like in Ruby world some libraries automatically implement methods like `find_by_` or
-`find_all_by_` suffixed with a field name,
-to specialize different find functions based on the field name.
+`find_all_by_` suffixed with a field name, to specialize different find functions based on the field name.
