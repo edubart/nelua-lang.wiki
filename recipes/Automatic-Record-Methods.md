@@ -94,10 +94,7 @@ in method xxx
 
 The `defining method 'xxx'` is a message shown only at compile-time, for debug purposes;
 note that it's only shown once, so we are really defining that method just once.
-
-`-- @edubart, can you rephrase the sentence below please? I don't understand its actual meaning...`
-
-While `in method xxx` is shown twice, because we call the method twice at runtime.
+And the `in method xxx` is a message shown twice, because we called the method `xxx` two times in our test.
 
 Great!
 
