@@ -1,5 +1,3 @@
-# Speeding up Nelua compilation
-
 Here are some tips to speedup compilation.
 
 ## Debugging compilation time
