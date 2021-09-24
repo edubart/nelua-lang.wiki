@@ -1,4 +1,4 @@
-These are a couple of videos I have watched and helped me a lot to understand, for example how Lua works behind the scenes.
+These are a couple of videos I, @stefanos82, have watched and helped me a lot to understand, for example how Lua works behind the scenes.
 
 Clearly there are other videos in the list, such as for C++ and so forth.
 
