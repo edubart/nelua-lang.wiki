@@ -6,6 +6,7 @@ Various videos that can help you understand, for example, how Lua works behind t
 | Garbage Collection in Lua, Roberto Ierusalimschy, PUC-Rio: LiM'19 talk 7 | https://www.youtube.com/watch?v=wGizKsOJQuE |
 | Functions in Lua, Roberto Ierusalimshy, PUC-Rio: LIM'17 talk 1 | https://www.youtube.com/watch?v=wdRGOE1N-FA |
 | How much does it cost - Roberto Ierusalimschy | https://www.youtube.com/watch?v=EUvgoxBm7uc |
+| Relative Pointers - Jonathan Blow | https://www.youtube.com/watch?v=Z0tsNFZLxSU |
 
 Various articles, research papers, etc (for PDF files, please **right-click on them and save them locally**):
 
