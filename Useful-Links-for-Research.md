@@ -10,22 +10,27 @@ Various videos that can help you understand, for example, how Lua works behind t
 
 Various articles, research papers, etc (for PDF files, please **right-click on them and save them locally**):
 
+### Memory Management
 - [Memory Allocation Strategies](https://www.gingerbill.org/series/memory-allocation-strategies/) by GingerBill
-- [C++ Reference](https://en.cppreference.com/w/) - Ideal for both C and C++ reference
-- [Concurrent Cycle Collection in Reference Counted Systems (PDF)](https://researcher.watson.ibm.com/researcher/files/us-bacon/Bacon01Concurrent.pdf)
-- [Compiler Design in C (PDF)](https://holub.com/goodies/compiler/compilerDesignInC.pdf)
-- [Essential C (PDF)](http://cslibrary.stanford.edu/101/EssentialC.pdf)
 - [Pointers and Memory (PDF)](http://cslibrary.stanford.edu/102/PointersAndMemory.pdf)
 - [The Lost Art of Structure Packing](http://www.catb.org/esr/structure-packing/)
-- [Is Parallel Programming Hard, And, If So, What Can You Do About It?](https://cdn.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html)
-- [Crafting Interpreters](https://craftinginterpreters.com/)
-- [Game Programming Patterns](https://gameprogrammingpatterns.com/)
-- [A Surprisingly Simple Lua Compiler (PDF)](http://www.inf.puc-rio.br/%7Eroberto/docs/paper-aot-preprint.pdf)
-- [Evaluating Optimizations for a High-Level Language (PDF)](http://www.inf.puc-rio.br/%7Eroberto/docs/Leonardo___SBLP_21.pdf)
-- [First-Class Functions in an Imperative World (PDF)](http://www.inf.puc-rio.br/~roberto/docs/funclua.pdf)
-- [A Parsing Machine for PEGs (PDF)](https://www.cs.tufts.edu/~nr/cs257/archive/roberto-ierusalimschy/lpegcompiler.pdf)
-- [Converting regexes to Parsing Expression Grammars (PDF)](http://www.inf.puc-rio.br/~roberto/docs/ry10-01.pdf)
 - [Centralized Memory Management](https://sasluca.github.io/cmm)
 - [Handles are the better pointers](https://floooh.github.io/2018/06/17/handles-vs-pointers.html)
+
+### Interpreters, Compilers, Parsers, etc
+- [Compiler Design in C (PDF)](https://holub.com/goodies/compiler/compilerDesignInC.pdf)
+- [Concurrent Cycle Collection in Reference Counted Systems (PDF)](https://researcher.watson.ibm.com/researcher/files/us-bacon/Bacon01Concurrent.pdf)
+- [Crafting Interpreters](https://craftinginterpreters.com/)
+- [A Surprisingly Simple Lua Compiler (PDF)](http://www.inf.puc-rio.br/%7Eroberto/docs/paper-aot-preprint.pdf)
+- [A Parsing Machine for PEGs (PDF)](https://www.cs.tufts.edu/~nr/cs257/archive/roberto-ierusalimschy/lpegcompiler.pdf)
+- [Converting regexes to Parsing Expression Grammars (PDF)](http://www.inf.puc-rio.br/~roberto/docs/ry10-01.pdf)
+- [Evaluating Optimizations for a High-Level Language (PDF)](http://www.inf.puc-rio.br/%7Eroberto/docs/Leonardo___SBLP_21.pdf)
+- [First-Class Functions in an Imperative World (PDF)](http://www.inf.puc-rio.br/~roberto/docs/funclua.pdf)
+
+### Various
+- [C++ Reference](https://en.cppreference.com/w/) - Ideal for both C and C++ reference
+- [Essential C (PDF)](http://cslibrary.stanford.edu/101/EssentialC.pdf)
+- [Is Parallel Programming Hard, And, If So, What Can You Do About It?](https://cdn.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html)
+- [Game Programming Patterns](https://gameprogrammingpatterns.com/)
 - [Modern C for C++ Peeps](https://floooh.github.io/2019/09/27/modern-c-for-cpp-peeps.html)
 - [Borrowing Trouble: The Difficulties Of A C++ Borrow-Checker](https://docs.google.com/document/d/e/2PACX-1vSt2VB1zQAJ6JDMaIA9PlmEgBxz2K5Tx6w2JqJNeYCy0gU4aoubdTxlENSKNSrQ2TXqPWcuwtXe6PlO/pub)
