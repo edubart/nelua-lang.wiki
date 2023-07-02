@@ -48,5 +48,8 @@ A curated list of awesome frameworks, libraries and software for the nelua progr
 - [nelua-bbtree](https://github.com/dcurrie/nelua-bbtree) - Bounded Balance Trees for Nelua
 - [nelua-fun](https://github.com/Rabios/nelua-fun) - Collection of various minimal C libraries bindings for Nelua
 
-### Benchmark
+## Benchmark
 - [nelua-benchmarks](https://github.com/edubart/nelua-benchmarks) - Benchmarks for comparing efficiency of Nelua with Lua, LuaJIT and C
+
+## Other
+- [aoc](https://github.com/edubart/aoc) - Advent of Code challenge solutions in Nelua
