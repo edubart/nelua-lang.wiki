@@ -35,6 +35,7 @@ A curated list of awesome frameworks, libraries and software for the nelua progr
 ## Libraries
 - [nelua-batteries](https://github.com/edubart/nelua-batteries) - Collection of various useful libraries for Nelua
 - [nelua-decl](https://github.com/edubart/nelua-decl) - C binding generator for Nelua using GCC Lua plugin.
+- [nelua-bbtree](https://github.com/dcurrie/nelua-bbtree) - Bounded Balance Trees for Nelua
 
 ### Benchmark
 - [nelua-benchmarks](https://github.com/edubart/nelua-benchmarks) - Benchmarks for comparing efficiency of Nelua with Lua, LuaJIT and C
