@@ -21,6 +21,11 @@ A curated list of awesome frameworks, libraries and software for the nelua progr
 - [nprof](https://github.com/Andre-LA/nprof) - Very basic profiler to Raylib-nelua
 - [tico-nelua](https://github.com/Andre-LA/tico-nelua) - Tinycoffee binding for Nelua
 - [rotor-nelua](https://github.com/Andre-LA/rotor-nelua) - ECS library written in Nelua
+- [Raylib.nelua](https://github.com/Its-Kenta/Raylib.nelua) - A handcrafted Raylib binding with love for the latest Raylib version
+
+### Graphics
+- [MiniFB.nelua](https://github.com/Its-Kenta/MiniFB.nelua) - Small cross platform library to create a framebuffer that you can draw pixels in
+
 
 ### IDE and Code Editor Support
 - [nelua-sublime](https://github.com/edubart/nelua-sublime) - Nelua syntax highlighting for Sublime Text
