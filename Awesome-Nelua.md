@@ -26,7 +26,6 @@ A curated list of awesome frameworks, libraries and software for the nelua progr
 ### Graphics
 - [MiniFB.nelua](https://github.com/Its-Kenta/MiniFB.nelua) - Small cross platform library to create a framebuffer that you can draw pixels in
 
-
 ### IDE and Code Editor Support
 - [nelua-sublime](https://github.com/edubart/nelua-sublime) - Nelua syntax highlighting for Sublime Text
 - [nelua-vscode](https://github.com/edubart/nelua-vscode) - Nelua syntax highlighting for Visual Studio Code
@@ -37,10 +36,14 @@ A curated list of awesome frameworks, libraries and software for the nelua progr
 ## Tools
 - [forkmon](https://github.com/edubart/forkmon) - Watch for file changes and auto restart an application using fork checkpoints to continue the process
 
+## OS development
+- [riscvm](https://github.com/edubart/riscvm) - RISC-V virtual machine written in Lua.
+
 ## Libraries
 - [nelua-batteries](https://github.com/edubart/nelua-batteries) - Collection of various useful libraries for Nelua
 - [nelua-decl](https://github.com/edubart/nelua-decl) - C binding generator for Nelua using GCC Lua plugin.
 - [nelua-bbtree](https://github.com/dcurrie/nelua-bbtree) - Bounded Balance Trees for Nelua
+- [nelua-fun](https://github.com/Rabios/nelua-fun) - Collection of various minimal C libraries bindings for Nelua
 
 ### Benchmark
 - [nelua-benchmarks](https://github.com/edubart/nelua-benchmarks) - Benchmarks for comparing efficiency of Nelua with Lua, LuaJIT and C
