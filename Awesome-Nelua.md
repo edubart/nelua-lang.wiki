@@ -6,6 +6,7 @@ A curated list of awesome frameworks, libraries and software for the nelua progr
 
 ### Web
 - [NeluaWS](https://github.com/Elpersonn/NeluaWS/) - Simple WebSocket program written in Nelua
+- [nelua-webview-demo](https://github.com/edubart/nelua-webview-demo) - Example using Nelua for WebView apps
 
 ### Games 
 - [nelua-game2048](https://github.com/edubart/nelua-game2048) - Clone of the 2048 game in Nelua using Raylib
