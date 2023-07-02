@@ -26,6 +26,7 @@ A curated list of awesome frameworks, libraries and software for the nelua progr
 
 ### Graphics
 - [MiniFB.nelua](https://github.com/Its-Kenta/MiniFB.nelua) - Small cross platform library to create a framebuffer that you can draw pixels in
+- [nelua-sfml](https://github.com/Caleb-o/nelua-sfml) - CSFML binding for the Nelua language
 
 ### IDE and Code Editor Support
 - [nelua-sublime](https://github.com/edubart/nelua-sublime) - Nelua syntax highlighting for Sublime Text
