@@ -1,4 +1,4 @@
-# awesome-nelua
+# Awesome Nelua
 A curated list of awesome frameworks, libraries and software for the nelua programming language.
 
 ### Package Manager
