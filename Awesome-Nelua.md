@@ -34,6 +34,7 @@ A curated list of awesome frameworks, libraries and software for the nelua progr
 - [nelua-vim](https://github.com/stefanos82/nelua.vim) - Nelua syntax highlighting for VIM
 - [ta-nelua](https://github.com/Andre-LA/ta-nelua) - Nelua module for Textadept
 - [nelua-lite-xl](https://github.com/Andre-LA/nelua-lite-xl) - Nelua syntax highlighting for lite-xl
+- [micro-nelua-plugin](https://github.com/leap0x7b/micro-nelua-plugin) - Nelua support for Micro text editor
 
 ## Tools
 - [forkmon](https://github.com/edubart/forkmon) - Watch for file changes and auto restart an application using fork checkpoints to continue the process
