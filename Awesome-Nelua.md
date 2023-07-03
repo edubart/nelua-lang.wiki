@@ -19,9 +19,10 @@ A curated list of awesome frameworks, libraries and software for the nelua progr
 
 ### Game Development
 - [nene](https://github.com/Andre-LA/nene) - Tiny game library built around SDL2 and it's extension libraries, written in Nelua
+- [rotor-nelua](https://github.com/Andre-LA/rotor-nelua) - ECS library written in Nelua
+- [irene](https://github.com/andre-la/irene) - Game framework on top of nene and rotor-nelua
 - [nprof](https://github.com/Andre-LA/nprof) - Very basic profiler to Raylib-nelua
 - [tico-nelua](https://github.com/Andre-LA/tico-nelua) - Tinycoffee binding for Nelua
-- [rotor-nelua](https://github.com/Andre-LA/rotor-nelua) - ECS library written in Nelua
 - [Raylib.nelua](https://github.com/Its-Kenta/Raylib.nelua) - A handcrafted Raylib binding with love for the latest Raylib version
 
 ### Graphics
