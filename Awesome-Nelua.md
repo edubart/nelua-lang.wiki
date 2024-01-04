@@ -18,12 +18,11 @@ A curated list of awesome frameworks, libraries and software for the nelua progr
 - [Antcopter](https://github.com/edubart/antcopter) - Winner game written for the first WASM4 Game JAM
 
 ### Game Development
-- [nene](https://github.com/Andre-LA/nene) - Tiny game library built around SDL2 and it's extension libraries, written in Nelua
+- [nene](https://codeberg.org/Nene/nene) - Tiny game library built around SDL2 and it's extension libraries, written in Nelua
 - [rotor-nelua](https://github.com/Andre-LA/rotor-nelua) - ECS library written in Nelua
-- [irene](https://github.com/andre-la/irene) - Game framework on top of nene and rotor-nelua
-- [nprof](https://github.com/Andre-LA/nprof) - Very basic profiler to Raylib-nelua
 - [tico-nelua](https://github.com/Andre-LA/tico-nelua) - Tinycoffee binding for Nelua
-- [Raylib.nelua](https://github.com/Its-Kenta/Raylib.nelua) - A handcrafted Raylib binding with love for the latest Raylib version
+- [Raylib.nelua](https://github.com/AuzFox/Raylib.nelua) - A handcrafted Raylib binding with love for the latest Raylib version
+- [LDtk.nelua](https://codeberg.org/Andre-LA/ldtk.nelua) - LDtk loader for Nelua
 
 ### Graphics
 - [MiniFB.nelua](https://github.com/Its-Kenta/MiniFB.nelua) - Small cross platform library to create a framebuffer that you can draw pixels in
